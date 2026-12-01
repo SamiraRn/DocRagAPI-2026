@@ -1,4 +1,4 @@
-$readme = @'
+
 # DocRagAPI
 
 Local Retrieval-Augmented Generation (RAG) REST API built with **.NET 11**, **Microsoft Semantic Kernel**, and **Ollama** (`llama3.2:3b` for grounded answer generation and `nomic-embed-text` for dense vector embeddings).
